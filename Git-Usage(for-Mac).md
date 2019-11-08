@@ -10,5 +10,6 @@ https://git-scm.com/downloads
 
 `git push`
 
-
+a userful Link about the command line:
+[github command line](https://rogerdudler.github.io/git-guide/)
 
